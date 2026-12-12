@@ -17,3 +17,10 @@ matiyhelp12.zip
 matiyhelp1704.zip
 fontawesome-free-7.1.0-web/
 _*.py
+
+# cPanel dump zips
+matiyhelp-cpanel-*.zip
+*.zip
+.git.bak*
+reports/
+
